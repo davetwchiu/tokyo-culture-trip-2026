@@ -6,14 +6,14 @@ section: 最新通告
 navigation: true
 nav_order: 9
 source: "https://www.tnm.jp/modules/r_free_page/index.php?id=2002&lang=ja"
-last_checked: "2026-11-22"
+last_checked: "2026-11-30"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
 offline: true
 ---
 
-**資料日期：2026年11月22日。** 此頁為核對紀錄，不是即時自動監察；出發前再查館方。
+**資料日期：2026年11月30日。** 此頁為核對紀錄，不是即時自動監察；出發前再查館方。
 
 | 項目 | 影響 |
 |---|---|
@@ -21,12 +21,23 @@ offline: true
 | [東洋館](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/toyokan/)及[本館17–20室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#rooms-17-20)11/30–12/31閉室 | 兩日均不可參觀 |
 | [東博本館4室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#room-4)10/26起閉室 | 不安排 |
 | [東博法隆寺伎樂面](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/horyuji/#room-3)週五、六公開 | 18日可列為優先，13日不可 |
+| [東博法隆寺第6室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/horyuji/#room-6)12/1–12/20書跡・染織（官方預告） | 18日可看此期；完整個別名單仍未刊 |
 | [東博第5室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/horyuji/#room-5)[水瓶](/tokyo-culture-trip-2026/works/dragon-ewer/)、墨台、水滴、匙12月18日不展 | 水瓶於[尚藏館中期：龍首水瓶](/tokyo-culture-trip-2026/museums/sannomaru/#dragon-ewer)；後三件不安排 |
 | [黑田特別室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/kuroda/#special-room)下一輪2027/1/1–11 | 12月只考慮記念室 |
 | [民藝館西館](/tokyo-culture-trip-2026/museums/mingeikan/#west-building)12/16公開 | 可參觀舊柳邸。館方已公布主要得獎作；完整個別名單仍未全列 |
 | 尚藏館中期11/26–12/20 | 後期國寶12/23才起，不混用 |
 | [Panasonic](/tokyo-culture-trip-2026/museums/panasonic/#new-mingei) 12/17平日不需日時預約 | 正式公告支持展期，但原頁「終了」標籤有矛盾，須複核 |
 | [五島](/tokyo-culture-trip-2026/museums/gotoh/#tea-exhibitions)12/19新展首日 | 完整個別展品名單未確認 |
+
+## 2026年11月30日查核（香港時間）
+
+本次查核範圍：既定行程場館（12/13尚藏館、12/14三得利、12/15根津、12/16民藝館及可選戶栗、12/17三井與汐留、12/18東博、12/19五島）的官方開放、閉室、出品及預約公告，以及JR東日本計劃工事與東京地鐵2026年新聞稿。未查核已訂餐廳或門票收件。
+
+- 影響日期與項目：12月18日（日本時間，香港時間同日）東京國立博物館法隆寺宝物館第6室
+- 已證實：官方法隆寺宝物館頁已刊登下期展示。會期為2026年12月1日（火）至12月20日（日），涵蓋12月18日（金）參觀日。主題為「書跡・染織」：書跡「古代インドと日本の古経典」（館方已點名《梵本心経および尊勝陀羅尼》《賢愚経断簡（大聖武）》等）；染織「在銘幡 文字が記された染織品」。總頁目前標為「予告」；以2026年12月18日查詢的官方展示頁已列出同一會期與主題。其餘既定場館未見新的閉館、閉室、目標展品移展或取消。本館2、3室自12月14日起閉室的既定安排不變，兩件漆工國寶（《宝相華螺鈿平塵燈台》《橘蒔絵手箱及び内容品》）的出品表會期仍至12月13日，12月18日仍不可當作可看。
+- 未知：完整個別出品名單（作品リスト）仍未刊登。
+- 官方證據：[東京國立博物館 法隆寺宝物館展示頁](https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&hid=16&lang=ja)、[同館2026年12月18日展示頁](https://www.tnm.jp/modules/r_exhibition/index.php?controller=hall&date=2026-12-18&hid=16&lang=ja)
+- 可選對策：12月18日法隆寺行程可將第6室此期書跡・染織列為可參觀項目；出發前再查是否已出完整名單。不必因此改期。
 
 ## 2026年11月22日查核（香港時間）
 
