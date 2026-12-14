@@ -6,7 +6,7 @@ navigation: true
 nav_order: 1
 is_home: true
 source: "https://www.tnm.jp/"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -25,7 +25,7 @@ offline: true
 
 [歷史與文化]({{ '/history/' | relative_url }}) ：[通史](/tokyo-culture-trip-2026/history/)、[政治史](/tokyo-culture-trip-2026/history/political/)、[文化史](/tokyo-culture-trip-2026/history/culture/)及[工藝史](/tokyo-culture-trip-2026/history/craft/)；先建立理解框架。
 
-[展館導覽]({{ '/museums/' | relative_url }}) ：七座主要博物館及美術館，東博六館另有逐室導覽。
+[展館導覽]({{ '/museums/' | relative_url }}) ：八座主要博物館及美術館，東博六館另有逐室導覽。
 
 [專題展品]({{ '/works/' | relative_url }}) ：本次重點國寶、重要文化財及相關作品，附官方原圖。
 

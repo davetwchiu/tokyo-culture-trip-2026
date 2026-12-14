@@ -6,7 +6,7 @@ section: 行程
 navigation: true
 nav_order: 2
 source: "https://www.tnm.jp/modules/r_free_page/index.php?id=113&lang=ja"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -22,7 +22,7 @@ offline: true
 | <span id="dec12">12/12</span> 六 | 抵達東京、休息，不安排趕館 | [地圖](https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%A7%85) |
 | <span id="dec13">12/13</span> 日 | 上午東博本館漆工，約9:30–11:15；下午尚藏館中期展 | [東博本館]({{ '/museums/tokyo-national-museum/buildings/honkan/' | relative_url }}) ・ [尚藏館中期](/tokyo-culture-trip-2026/museums/sannomaru/#mid-period) ・ [漆工展室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#lacquer-room)、[午餐](/tokyo-culture-trip-2026/lunch/#dec13) |
 | <span id="dec14">12/14</span> 一 | 三得利法華經美術，上午 | [三得利法華經展](/tokyo-culture-trip-2026/museums/suntory/#lotus-sutra) ・ [午餐](/tokyo-culture-trip-2026/lunch/#dec14) |
-| <span id="dec15">12/15</span> 二 | 根津彫る漆，上午，約10:00–12:45 | [根津彫る漆](/tokyo-culture-trip-2026/museums/nezu/#lacquer-exhibition) ・ [午餐](/tokyo-culture-trip-2026/lunch/#dec15) |
+| <span id="dec15">12/15</span> 二 | 根津彫る漆，上午，約10:00–12:45；下午三井記念美術館，約14:30–16:30 | [根津彫る漆](/tokyo-culture-trip-2026/museums/nezu/#lacquer-exhibition) ・ [午餐](/tokyo-culture-trip-2026/lunch/#dec15) ・ [三井雪松與四季](/tokyo-culture-trip-2026/museums/mitsui/) |
 | <span id="dec16">12/16</span> 三 | 日本民藝館及西館，上午 | [民藝館]({{ '/museums/mingeikan/' | relative_url }}) ・ [西館](/tokyo-culture-trip-2026/museums/mingeikan/#west-building)、[午餐](/tokyo-culture-trip-2026/lunch/#dec16) |
 | <span id="dec17">12/17</span> 四 | 午後汐留吉田璋也設計展 | [汐留]({{ '/museums/panasonic/' | relative_url }}) ・ [新作民藝](/tokyo-culture-trip-2026/museums/panasonic/#new-mingei) |
 | <span id="dec18">12/18</span> 五 | 法隆寺寶物館、廣重、竹斎読書図；早晚緩衝 | [法隆寺]({{ '/museums/tokyo-national-museum/buildings/horyuji/' | relative_url }}) ・ [本館]({{ '/museums/tokyo-national-museum/buildings/honkan/' | relative_url }}) ・ [廣重](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#hiroshige-room)、[國寶室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#treasure-room)、[午餐](/tokyo-culture-trip-2026/lunch/#dec18) |
