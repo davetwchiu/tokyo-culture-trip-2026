@@ -7,7 +7,7 @@ navigation: false
 nav_order: 2
 parent: /works/
 source: "https://www.osakamushis.jp/news/2009/isejingu/isejingu_item.html"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -28,3 +28,5 @@ offline: true
 ## 相關展品與背景
 
 [所在展室：東博本館2室](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#lacquer-room) · [燈台的平塵與螺鈿](/tokyo-culture-trip-2026/works/lotus-lamp/) · [根津雕漆](/tokyo-culture-trip-2026/works/nezu-carved-lacquer/) · [神佛習合](/tokyo-culture-trip-2026/history/culture/#syncretism)
+
+12/15三井[舟月蒔繪二重手箱](/tokyo-culture-trip-2026/works/mitsui-moon-box/)：比較奉納橘手箱與詩意裝飾手箱；二者用途不可混同。

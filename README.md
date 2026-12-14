@@ -39,6 +39,10 @@ The build runs `_scripts/check_site.py` against the rendered HTML before upload.
 
 This repository and its Pages site are public so the link can be shared with friends. Every page and commit in this repository is visible publicly. Content edits made on `main` are published automatically.
 
+### Museum integration standard
+
+New museum additions must follow the existing information architecture: a concise museum route/room guide; separate featured-work pages linked from the date-indexed works section; link or extend relevant craft glossary, history and cross-museum comparisons; add reciprocal links from related existing works when useful. Do not place all research in one museum page or create redundant standalone explanations. Preserve existing anchors and public-site privacy.
+
 ### Featured-work image standard
 
 Every featured work should show an actual-object image near the top whenever a reusable image is available. Prefer ColBase (CC BY-compatible, subject to its terms), Commons licensed original-object photographs, and historical public-domain photographs. Add close-ups only when they explain documented construction or techniques. If permission is unconfirmed, put an explicit official original-image link near the opening; mark any comparison or replica as such. Do not imply a replica/comparison image is the actual object. Cite the image author, source and reuse license. See https://colbase.nich.go.jp/pages/term and https://emuseum.nich.go.jp/about?langId=en (different reuse terms).

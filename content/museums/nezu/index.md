@@ -7,7 +7,7 @@ navigation: false
 nav_order: 2
 parent: /museums/
 source: "https://www.nezu-muse.or.jp/jp/exhibitions/view-122.html"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: "根津美術館"
 maps_origin: ""
 maps_destination: ""
@@ -56,3 +56,5 @@ offline: true
 ## 延伸閱讀：站內導讀
 
 [雕漆及填漆作品專題](/tokyo-culture-trip-2026/works/nezu-carved-lacquer/) · [東博燈台](/tokyo-culture-trip-2026/works/lotus-lamp/) · [橘蒔繪手箱](/tokyo-culture-trip-2026/works/tachibana-box/) · [本館漆工](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#lacquer-room) · [唐物與茶文化](/tokyo-culture-trip-2026/history/culture/#tea) · [五島茶器](/tokyo-culture-trip-2026/museums/gotoh/#tea-exhibitions)
+
+同日下午三井[舟月蒔繪二重手箱](/tokyo-culture-trip-2026/works/mitsui-moon-box/)：從刻漆轉到蒔繪與芦手文字，對照兩館材料工序。

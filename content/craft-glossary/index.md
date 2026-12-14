@@ -6,7 +6,7 @@ section: 工藝詞彙
 navigation: true
 nav_order: 6
 source: "https://www.nezu-muse.or.jp/jp/exhibitions/view-122.html"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -193,6 +193,26 @@ offline: true
   <div class="glossary-entry">
     <dt id="sazen"><a href="/tokyo-culture-trip-2026/museums/suntory/#sazen">作善</a><span class="glossary-reading">さぜん</span></dt>
     <dd>宗教性善行，造像寫經供養等</dd>
+  </div>
+  <div class="glossary-entry">
+    <dt id="kindei"><a href="/tokyo-culture-trip-2026/history/craft/#painting-materials">金泥</a><span class="glossary-reading">きんでい</span></dt>
+    <dd>細金粉與黏結劑調成可塗繪的材料；<a href="/tokyo-culture-trip-2026/works/mitsui-snow-pines/">雪松圖實例</a></dd>
+  </div>
+  <div class="glossary-entry">
+    <dt id="kinsunago"><a href="/tokyo-culture-trip-2026/history/craft/#painting-materials">金砂子</a><span class="glossary-reading">きんすなご</span></dt>
+    <dd>碎金箔等撒佈形成粒狀閃光；與金泥連續塗面比較。</dd>
+  </div>
+  <div class="glossary-entry">
+    <dt id="mitate">見立て<span class="glossary-reading">みたて</span></dt>
+    <dd>把材料、形色或器物聯想為另一事物；<a href="/tokyo-culture-trip-2026/works/mitsui-rabbits/">木紋如風</a>、<a href="/tokyo-culture-trip-2026/works/mitsui-tea/">釉景如月</a>。</dd>
+  </div>
+  <div class="glossary-entry">
+    <dt id="ashide"><a href="/tokyo-culture-trip-2026/history/culture/#seasonal-literature">芦手絵</a><span class="glossary-reading">あしでえ</span></dt>
+    <dd>文字變形融入景物；<a href="/tokyo-culture-trip-2026/works/mitsui-moon-box/">舟月手箱</a>。非獨立漆工製作技法。</dd>
+  </div>
+  <div class="glossary-entry">
+    <dt id="fusuma">襖<span class="glossary-reading">ふすま</span></dt>
+    <dd>室內滑動隔扇，亦可承載繪畫；<a href="/tokyo-culture-trip-2026/works/mitsui-rabbits/">抱一襖</a>。</dd>
   </div>
 </dl>
 

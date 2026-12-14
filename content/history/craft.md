@@ -7,7 +7,7 @@ navigation: false
 nav_order: 3
 parent: /history/
 source: "https://www.nihonkogeikai.or.jp/en/urushiwork/"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -228,6 +228,10 @@ offline: true
 [e國寶：N-237](https://emuseum.nich.go.jp/detail?content_base_id=100769&content_part_id=30&langId=ja)；[N-238](https://emuseum.nich.go.jp/detail?content_base_id=100769&content_part_id=31&langId=ja)。
 
 吉田璋也展則提供另一個木工角度：不是宗教造像，而是家具、燈具及日用品。設計必須考慮構造、重量、使用者的動作、原材料取得及是否能穩定反覆生產。[汐留美術館展覽介紹](https://panasonic.co.jp/ew/museum/exhibition/26/261015/index.html)。
+
+### 繪畫材料：紙白、金泥、砂子與木紋 {#painting-materials}
+
+金泥是可用於塗繪的細金粉混合物；金砂子以細碎金箔等撒出離散的閃光，金地亦可能有其他製法，不能從顏色推定所有作品的技法。[雪松図屏風](/tokyo-culture-trip-2026/works/mitsui-snow-pines/)讓紙底的白色形成積雪，同室山口素絢則用白色顏料表現雪。[秋草に兎図襖](/tokyo-culture-trip-2026/works/mitsui-rabbits/)斜貼薄木板，以木紋表現風；[日月松鶴図屏風](/tokyo-culture-trip-2026/works/mitsui-sun-moon/)嵌金屬日月。對照漆工的金屬粉與貝片，思考同一材料在不同基底上的作用。館方原物圖及技法解說：[三井四季展](https://www.mitsui-museum.jp/exhibition/index.html)。
 
 ## 五、陶瓷：火與材料共同塑造器物 {#ceramics}
 

@@ -7,7 +7,7 @@ navigation: false
 nav_order: 2
 parent: /history/
 source: "https://www.metmuseum.org/exhibitions/listings/2019/kyoto-capital-artistic-imagination/exhibition-guide"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -141,6 +141,14 @@ offline: true
 觀看《[名所江戸百景](/tokyo-culture-trip-2026/works/hiroshige/)》時，先不要只找最著名的作品；不妨看畫家如何表達不同市區、四季、天氣和人物活動，想像當時的購買者如何辨認及重訪這些地方。其套色、版木及摺印的具體方法留待工藝史詳述。
 
 [東博：廣重「江戸のベストアングル」](https://www.tnm.jp/modules/r_free_page/index.php?id=2759)
+
+### 三井商家、收藏與城市文化 {#mitsui-patronage}
+
+三井高利（1622–1694）於1673年開越後屋；現金交易與裁售布匹促進商業擴張。江戶中期營業收益增加，各家支系購入茶器、書畫等收藏，明治後業務進入金融和貿易。不同支系的舊藏標籤可用來理解收藏傳承；不等於作品製作地。三井家庇護圓山應舉，現館2005年開設於1929年三井本館，近代商業建築因此承載更早的物質文化。[三井館方歷史](https://www.mitsui-museum.jp/overview/overview.html) · [雪松図屏風](/tokyo-culture-trip-2026/works/mitsui-snow-pines/) · [茶器與如庵](/tokyo-culture-trip-2026/works/mitsui-tea/)。
+
+### 四季、和漢文學與器物意匠 {#seasonal-literature}
+
+季節題材既可寫實，亦可透過詩歌、命名及見立て讓物件取得聯想。平安古筆的和歌以筆跡與紙面形成視覺節奏（[三色紙](/tokyo-culture-trip-2026/works/mitsui-three-shikishi/)）；室町[舟月蒔繪二重手箱](/tokyo-culture-trip-2026/works/mitsui-moon-box/)把《和漢朗詠集》詩句融進漆器。[日月松鶴圖](/tokyo-culture-trip-2026/works/mitsui-sun-moon/)則把時間次序凝聚於屏風，而同室酒呑童子絵巻的異界四季另具敘事功能。[館方展覽](https://www.mitsui-museum.jp/exhibition/index.html)。
 
 ## 六、現代的「日本美術」如何形成 {#heritage}
 

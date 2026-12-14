@@ -7,7 +7,7 @@ navigation: false
 nav_order: 4
 parent: /history/
 source: "https://www.metmuseum.org/art/collection/search/62898"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 offline: true
 ---
 
@@ -24,6 +24,8 @@ offline: true
 *鎌倉彫文箱局部：注意先雕刻木胎形成的紋樣及刀口。工法比較例。 圖像：[Pqks758 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KamakuraBori-enlargement.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。*
 
 12/13先看[本館漆工](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/honkan/#lacquer-room)的[燈台](/tokyo-culture-trip-2026/works/lotus-lamp/)、[橘手箱](/tokyo-culture-trip-2026/works/tachibana-box/)和彫木漆塗笈；12/15到[根津](/tokyo-culture-trip-2026/museums/nezu/#lacquer-exhibition)比較厚漆雕刻、刻線填金與刻紋填漆。
+
+12/15下午三井[舟月蒔繪二重手箱](/tokyo-culture-trip-2026/works/mitsui-moon-box/)將詩句融入蒔繪；與根津的刻漆、東博橘手箱的奉納裝飾相比，分清工序、材料與圖像意義。三井[櫻木地茶箱](/tokyo-culture-trip-2026/works/mitsui-tea/)又利用未髹飾外觀和蓋內蒔繪的反差。
 
 **觀察：** 凸紋是堆高材料、雕刻厚漆，還是雕刻木胎？色彩由粉末、貝片、金箔還是異色漆形成？[工藝史：彫漆與彫木](/tokyo-culture-trip-2026/history/craft/#carved-lacquer)。
 
@@ -51,7 +53,7 @@ offline: true
 
 *長次郎黑樂茶碗，約1575年。比較井戶茶碗的開放器形與黑樂的近直立碗壁；非本次展品。 圖像：[The Metropolitan Museum of Art（17.118.74）](https://commons.wikimedia.org/wiki/File:MET_DP247421.jpg) · [CC0](https://creativecommons.org/publicdomain/zero/1.0/)。*
 
-12/15根津[冬の茶会](/tokyo-culture-trip-2026/museums/nezu/#tea-exhibition)，12/19五島[茶道具取合せ](/tokyo-culture-trip-2026/museums/gotoh/#toriawase)及[朝鮮半島陶瓷](/tokyo-culture-trip-2026/museums/gotoh/#korean-ceramics)。比較朝鮮陶器如何在日本茶文化中取得新價值，以及日本陶工如何另行創造茶碗。
+12/15三井[茶器與如庵](/tokyo-culture-trip-2026/works/mitsui-tea/)以銘、釉色、木材及茶席組合喚起季節；12/15根津[冬の茶会](/tokyo-culture-trip-2026/museums/nezu/#tea-exhibition)，12/19五島[茶道具取合せ](/tokyo-culture-trip-2026/museums/gotoh/#toriawase)及[朝鮮半島陶瓷](/tokyo-culture-trip-2026/museums/gotoh/#korean-ceramics)。比較朝鮮陶器如何在日本茶文化中取得新價值，以及日本陶工如何另行創造茶碗。
 
 ![典型冬季四疊半茶室示意：床之間（Tokonoma）、水屋（Mizuya）、爐（hearth）、主人與客席。非五島實際平面圖。](https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Tearoom_layout.svg/500px-Tearoom_layout.svg.png)
 {: loading="lazy" style="display:block;max-width:100%;height:auto;max-height:600px;object-fit:contain;margin:1rem auto .4rem;"}

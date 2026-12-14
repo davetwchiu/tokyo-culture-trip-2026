@@ -6,7 +6,7 @@ section: 專題展品
 navigation: true
 nav_order: 5
 source: "https://emuseum.nich.go.jp/"
-last_checked: "2026-11-20"
+last_checked: "2026-12-14"
 maps_query: ""
 maps_origin: ""
 maps_destination: ""
@@ -36,6 +36,15 @@ offline: true
 ## [12/15｜根津](/tokyo-culture-trip-2026/museums/nezu/#lacquer-exhibition)
 
 - [雕漆與填漆](/tokyo-culture-trip-2026/works/nezu-carved-lacquer/)：凸紋究竟來自厚漆還是木胎？凹紋如何填金或填漆？
+
+## [12/15｜三井記念美術館](/tokyo-culture-trip-2026/museums/mitsui/)
+
+- [雪松図屏風](/tokyo-culture-trip-2026/works/mitsui-snow-pines/)：紙白、金泥與砂子如何表現雪？
+- [秋草に兎図襖](/tokyo-culture-trip-2026/works/mitsui-rabbits/)：木紋如何成為風？
+- [舟月蒔絵二重手箱](/tokyo-culture-trip-2026/works/mitsui-moon-box/)：詩句如何藏在漆器圖案？
+- [日月松鶴図屏風](/tokyo-culture-trip-2026/works/mitsui-sun-moon/)：日月金屬板與季節如何並置？
+- [桜木地茶箱與有明水指](/tokyo-culture-trip-2026/works/mitsui-tea/)：器名、木地與釉色如何喚起四季？
+- [三色紙](/tokyo-culture-trip-2026/works/mitsui-three-shikishi/)：和歌如何成為書法空間？
 
 ## [12/18｜法隆寺寶物館](/tokyo-culture-trip-2026/museums/tokyo-national-museum/buildings/horyuji/)
 
